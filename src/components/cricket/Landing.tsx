@@ -172,6 +172,24 @@ export function Landing({ onPlay }: Props) {
               <span className="text-sm leading-none font-semibold">𝕏</span> X
             </a>
           </div>
+          
+          <div className="mt-6 flex justify-center">
+            <a
+              href="https://www.shipnlaunch.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Featured on ShipNLaunch"
+            >
+              <img
+                src="https://www.shipnlaunch.com/badges/featured-dark.svg"
+                alt="Featured on ShipNLaunch"
+                width={240}
+                height={56}
+                loading="lazy"
+              />
+            </a>
+          </div>
+
         </footer>
       </div>
     </div>
