@@ -24,3 +24,10 @@ Run 4 snapshot (before V2.1): browser coverage was ODI-only, Test replay was not
 - [x] Verify live production metadata, canonical URL, favicon, robots.txt, sitemap.xml, empty Top Runs state, and an ODI replay with no page errors or failed requests.
 
 Remaining verification limits: two moderate minimatch advisories (GHSA-g3hv-75wg-m249 and GHSA-c859-jr93-m5j4) affect development tooling at 10.2.5; its parent requires ^10.2.2 while the first common fixed version is 11.0.8, so a major-version override would violate that range. Limited-overs browser campaigns ended by early elimination, so later knockout/bracket UI paths were not traversed; those structures remain covered by algorithmic audits. Production playback controls are live, but the Vercel deployment commit/build identifier was unavailable, so the exact deployed dependency lockfile cannot be confirmed. Build succeeds with non-fatal Vite/Nitro configuration warnings. Rain-interrupted and abandoned-match handling are unsupported and were not added.
+
+# Official Branding & Freemium Monetisation Release (in progress)
+
+- [ ] Integrate the supplied CRIC XI crest in the app, footer, favicon, and social-sharing metadata.
+- [ ] Add account profiles and a server-backed allowance of two genuinely completed tournament runs.
+- [ ] Add a ₹149 one-time Razorpay unlock, verified payment records, restore access, and modular conversion events.
+- [ ] Verify desktop/mobile flows, preserve gameplay and history, run lint/typecheck/build, and do not deploy.
